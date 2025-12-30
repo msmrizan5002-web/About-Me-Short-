@@ -1,0 +1,154 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: #f0f2f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Container */
+.container {
+    max-width: 900px;
+    margin: 50px auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.container:hover {
+    transform: translateY(-5px);
+}
+
+/* Header */
+.header {
+    text-align: center;
+    padding-bottom: 25px;
+    border-bottom: 2px solid #e0e0e0;
+}
+
+.header h1 {
+    font-size: 36px;
+    color: #1a73e8;
+}
+
+.header p {
+    font-size: 16px;
+    color: #555;
+    margin-top: 8px;
+}
+
+/* Section Headings */
+section {
+    margin-top: 35px;
+}
+
+h2 {
+    color: #1a73e8;
+    font-size: 24px;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #e0e0e0;
+    padding-bottom: 5px;
+}
+
+/* List styles */
+ul {
+    list-style: none;
+}
+
+ul li {
+    margin-bottom: 10px;
+}
+
+/* Skills Section */
+.skills span {
+    display: inline-block;
+    background: #e0f0ff;
+    color: #1a73e8;
+    padding: 6px 12px;
+    border-radius: 5px;
+    margin: 5px 5px 0 0;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.skills span:hover {
+    background: #1a73e8;
+    color: #fff;
+    transform: scale(1.1);
+}
+
+/* Experience & Education */
+.item {
+    margin-bottom: 25px;
+}
+
+.item h3 {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 3px;
+}
+
+.item span {
+    display: block;
+    font-size: 14px;
+    color: #888;
+    margin-bottom: 8px;
+}
+
+/* Skill Bars */
+.skill-bar {
+    margin: 8px 0;
+    background: #e0e0e0;
+    border-radius: 8px;
+    overflow: hidden;
+    height: 18px;
+}
+
+.skill-bar div {
+    height: 100%;
+    background: #1a73e8;
+    width: 0;
+    border-radius: 8px;
+    animation: loadSkill 2s forwards;
+}
+
+@keyframes loadSkill {
+    from { width: 0; }
+    to { width: var(--skill-width); }
+}
+
+/* Projects */
+.projects .item p {
+    color: #555;
+}
+
+/* Certifications */
+.certifications ul li {
+    margin-bottom: 8px;
+}
+
+/* Footer / Contact */
+.contact {
+    text-align: center;
+    margin-top: 35px;
+    font-size: 14px;
+    color: #555;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .header h1 {
+        font-size: 28px;
+    }
+    h2 {
+        font-size: 20px;
+    }
+}
